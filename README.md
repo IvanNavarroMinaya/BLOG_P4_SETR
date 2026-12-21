@@ -1,4 +1,4 @@
-# SETR P4 – Vehículo autónomo seguidor de línea
+# SETR P4 – SmartRobot FollowLine & IoT
 
 **Asignatura:** Sistemas Empotrados y de Tiempo Real  
 **Titulación:** Grado en Ingeniería de Robótica Software  
