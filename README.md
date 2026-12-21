@@ -22,11 +22,12 @@ Demostración de funcionamiento del coche en circuito de casa y trazas.
 
 ### Modo safe
 
-![Demo safe](docs/demo_safe.MOV)
+[▶️ Ver demostración del modo safe](https://ivannavarrominaya.github.io/BLOG_P4_SETR/player_safe.html)
+
 
 ### Modo performance
 
-![Demo performance](docs/demo_performance.MOV)
+[▶️ Ver demostración del modo performance](https://ivannavarrominaya.github.io/BLOG_P4_SETR/player_performance.html)
 
 ---
 
